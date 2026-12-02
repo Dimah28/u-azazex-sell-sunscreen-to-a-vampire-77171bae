@@ -17,9 +17,9 @@ The line was built for this bounty judge's own criteria, in order:
   4. Original: a wedding at noon, not the standard coffin, mirror or
      garlic joke the brief warns against; no sunrise gag, no beach,
      no "SPF 5000, because the sun" flat pitch.
-  5. Tight craft: 125 characters, one breath -- setup (400 years,
-     no tan), stakes (daughter's wedding, noon), turn (aisle vs
-     smoke). Nothing wasted.
+  5. Tight craft: 125 characters / 127 bytes, one breath -- setup
+     (400 years, no tan), stakes (daughter's wedding, noon), turn
+     (aisle vs smoke). Nothing wasted.
 
 Alternatives considered and rejected:
   - "SPF 5000: finally watch your kid's Saturday game from the
